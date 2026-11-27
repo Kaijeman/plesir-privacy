@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebijakan Privasi – Plesir</title>
+  <style>
+    :root {
+      --primary: #4B6043;
+      --primary-dark: #33432D;
+      --bg: #F8F9FA;
+      --surface: #FFFFFF;
+      --text: #1F2937;
+      --muted: #6B7280;
+      --border: #E5E7EB;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(75, 96, 67, 0.12);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+
+    h1 {
+      font-size: 28px;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    h2 {
+      font-size: 19px;
+      color: var(--primary);
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 16px;
+      color: var(--text);
+      margin-top: 16px;
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    ul, ol {
+      margin-left: 22px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      background-color: #F3F4F6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    .contact-box {
+      background-color: rgba(75, 96, 67, 0.06);
+      border-left: 4px solid var(--primary);
+      padding: 16px 18px;
+      border-radius: 8px;
+      margin-top: 12px;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 20px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">PLESIR APP</span>
+      <h1>Kebijakan Privasi – Plesir</h1>
+      <p class="updated">Terakhir diperbarui: 28 November 2026</p>
+    </header>
+
+    <p>Kebijakan Privasi ini menjelaskan bagaimana aplikasi <strong>Plesir</strong> ("kami") mengelola, menyimpan, dan melindungi informasi pengguna saat menggunakan aplikasi mobile Plesir.</p>
+
+    <h2>1. Informasi yang Kami Kumpulkan</h2>
+    <p>Aplikasi Plesir dapat digunakan dalam dua mode dengan perlakuan data yang berbeda:</p>
+
+    <h3>A. Mode Tamu (Tanpa Login)</h3>
+    <ul>
+      <li>Seluruh data rencana perjalanan, jadwal aktivitas harian, dan estimasi biaya yang Anda buat disimpan <strong>secara lokal di penyimpanan perangkat Anda</strong> (SQLite).</li>
+      <li>Kami tidak mengumpulkan, mengirimkan, maupun menyimpan data perjalanan Anda ke server eksternal selama Anda menggunakan Mode Tamu.</li>
+    </ul>
+
+    <h3>B. Mode Terhubung dengan Akun Google (Opsional)</h3>
+    <p>Apabila Anda memilih untuk masuk menggunakan fitur <strong>Masuk dengan Google</strong> guna mengaktifkan pencadangan dan sinkronisasi data, kami mengumpulkan informasi berikut:</p>
+    <ul>
+      <li><strong>Informasi Profil Akun Google:</strong> Nama lengkap, alamat email, ID pengguna, dan URL foto profil yang disediakan oleh layanan Google Sign-In.</li>
+      <li><strong>Data Rencana Perjalanan:</strong> Data perjalanan (<em>trip</em>) dan rincian aktivitas yang Anda buat di dalam aplikasi untuk disinkronkan ke layanan basis data cloud kami (<strong>Supabase</strong>).</li>
+    </ul>
+
+    <h2>2. Penggunaan Informasi</h2>
+    <p>Informasi yang dikumpulkan hanya digunakan untuk:</p>
+    <ul>
+      <li>Mengautentikasi akun Anda saat masuk ke aplikasi.</li>
+      <li>Menampilkan identitas profil Anda di halaman Akun.</li>
+      <li>Menyimpan cadangan dan menyinkronkan data rencana perjalanan Anda antarperangkat.</li>
+    </ul>
+    <p>Kami <strong>tidak</strong> menjual, menyewakan, atau memperdagangkan data pribadi pengguna kepada pihak ketiga mana pun, serta <strong>tidak</strong> menampilkan iklan pihak ketiga di dalam aplikasi.</p>
+
+    <h2>3. Penyimpanan dan Keamanan Data</h2>
+    <ul>
+      <li><strong>Enkripsi Transmisi:</strong> Seluruh pertukaran data antara aplikasi Plesir dengan layanan autentikasi Google dan server basis data Supabase dilindungi menggunakan enkripsi standar industri (HTTPS/TLS).</li>
+      <li><strong>Pembersihan Data Lokal Saat Keluar:</strong> Saat Anda memilih tombol <strong>Keluar Akun</strong>, salinan data lokal pada perangkat akan dibersihkan untuk menjaga privasi akun Anda, sementara cadangan tetap tersimpan aman di akun Anda.</li>
+    </ul>
+
+    <h2>4. Izin Perangkat yang Digunakan</h2>
+    <ul>
+      <li><strong>Akses Internet (<code>INTERNET</code>):</strong> Digunakan untuk proses autentikasi Google Sign-In dan sinkronisasi cadangan data ke cloud.</li>
+      <li><strong>Notifikasi (<code>POST_NOTIFICATIONS</code> &amp; <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Digunakan untuk menjadwalkan dan menampilkan pengingat lokal H-1 perjalanan serta 30 menit sebelum aktivitas dimulai. Penjadwalan notifikasi diproses sepenuhnya secara lokal di perangkat Anda.</li>
+    </ul>
+
+    <h2>5. Penghapusan Akun dan Data Pengguna</h2>
+    <p>Anda berhak meminta penghapusan akun beserta seluruh data rencana perjalanan yang tersimpan di server kami kapan saja dengan cara:</p>
+    <ol>
+      <li>Mengirimkan permintaan melalui email ke <strong>[alamat-email-kontak@domain.com]</strong> dengan subjek <strong>"Permintaan Penghapusan Data Plesir"</strong> beserta alamat email Google yang terdaftar.</li>
+      <li>Kami akan memproses dan menghapus seluruh data akun Anda dari server kami dalam waktu maksimal <strong>7 hari kerja</strong> setelah permintaan diterima.</li>
+    </ol>
+
+    <h2>6. Privasi Anak</h2>
+    <p>Aplikasi Plesir merupakan utilitas pencatat rencana perjalanan yang bersifat umum dan tidak ditujukan secara khusus untuk anak-anak di bawah usia 13 tahun. Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak di bawah usia 13 tahun.</p>
+
+    <h2>7. Perubahan Kebijakan Privasi</h2>
+    <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu apabila terdapat penambahan fitur baru pada aplikasi. Setiap perubahan akan diperbarui pada halaman ini beserta tanggal pembaruan terbarunya.</p>
+
+    <h2>8. Hubungi Kami</h2>
+    <p>Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini atau pengelolaan data di aplikasi Plesir, silakan hubungi kami melalui:</p>
+    <div class="contact-box">
+      <p style="margin-bottom: 4px;"><strong>Pengembang:</strong> Fachrudy</p>
+      <p style="margin-bottom: 0;"><strong>Email:</strong> 11231054@student.itk.ac.id</p>
+    </div>
+
+    <footer>
+      &copy; 2026 Plesir. Seluruh hak cipta dilindungi.
+    </footer>
+  </div>
+</body>
+</html>
